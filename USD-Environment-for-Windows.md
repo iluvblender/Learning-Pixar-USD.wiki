@@ -1,3 +1,5 @@
+
+```cmd
 @echo off
 
 pushd %~dp0
@@ -24,3 +26,4 @@ echo "%USD_PLUGIN%"
 set PATH=%PYTHON27_DEPS%;%USD_LIB%;%USD_BIN%;
 
 set INTERPRETER=%~dp0\USD\deps\python\python.exe
+```
